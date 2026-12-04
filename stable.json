@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "version": "0.3.5",
+  "installerBytes": 345334949,
+  "highlights": {
+    "en": "Settings redesign, Friends improvements and more reliable rendering",
+    "cs": "Přepracované Nastavení, vylepšení Friends a spolehlivější vykreslování"
+  }
+}
