@@ -1,0 +1,9 @@
+{
+  "kind": "transport-qa-only",
+  "installable": false,
+  "description": "Inert original text. Not a StarNeco discovery or signed installer manifest; never use for installation.",
+  "assetUrl": "https://github.com/Anvilistic/starneco-releases/releases/download/qa-transport-20261205/qa-transport-fixture.txt",
+  "bytes": 114,
+  "sha256": "06cb4b8402e02c56dea9f77cbf7c72aee0968549cbb490ac87c53050ac2447fd",
+  "checksumUrl": "https://github.com/Anvilistic/starneco-releases/releases/download/qa-transport-20261205/qa-transport-fixture.txt.sha256"
+}
