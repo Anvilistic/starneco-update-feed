@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "0.5.0-beta.10",
-  "installerBytes": 369030806,
+  "version": "0.5.0-beta.12",
+  "installerBytes": 369050240,
   "highlights": {
-    "en": "Smoother controls and a staged dashboard startup.",
-    "cs": "Plynulejší ovládání a postupné spuštění palubních přístrojů."
+    "en": "Friends location and shard, steadier Fleet setup, and simpler portrait loading.",
+    "cs": "Poloha a shard přátel, stabilnější nastavení flotily a jednodušší načítání portrétů."
   }
 }
