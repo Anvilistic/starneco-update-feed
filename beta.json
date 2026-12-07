@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "0.6.0-beta.2",
-  "installerBytes": 373275129,
+  "version": "0.6.0-beta.3",
+  "installerBytes": 373303117,
   "highlights": {
-    "en": "Rust-backed telemetry, compact Friends, improved activity, location and Logbook. Manual unsigned beta.",
-    "cs": "Telemetrie s Rust jádrem, kompaktní Friends, lepší aktivita, lokace a deník. Ruční nepodepsaná beta."
+    "en": "Fleet setup first-open and reopen fix, telemetry and rendering refinements. Manual unsigned beta.",
+    "cs": "Oprava prvního i opakovaného otevření Fleet setupu, vylepšení telemetrie a vykreslování. Ruční nepodepsaná beta."
   }
 }
