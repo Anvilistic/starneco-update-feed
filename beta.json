@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "0.5.0-beta.13",
-  "installerBytes": 374008030,
+  "version": "0.6.0-beta.2",
+  "installerBytes": 373275129,
   "highlights": {
-    "en": "Overlay previews, a cleaner Friends panel and Settings, and portrait render progress.",
-    "cs": "Náhledy překrytí, přehlednější Přátelé a Nastavení a průběh vykreslování portrétu."
+    "en": "Rust-backed telemetry, compact Friends, improved activity, location and Logbook. Manual unsigned beta.",
+    "cs": "Telemetrie s Rust jádrem, kompaktní Friends, lepší aktivita, lokace a deník. Ruční nepodepsaná beta."
   }
 }
